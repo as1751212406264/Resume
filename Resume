@@ -1,0 +1,220 @@
+Here's a simple, professional-looking resume created using HTML and CSS. I've tried to make it look like it was created by a student:<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>C Kameshwari - Resume</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 30px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 28px;
+      color: #2e86de;
+    }
+
+    h2 {
+      font-size: 22px;
+      color: #444;
+      margin-bottom: 8px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 4px;
+    }
+
+    p, li {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+
+    .contact-info {
+      margin-top: -10px;
+      margin-bottom: 20px;
+      font-size: 15px;
+      color: #555;
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>C Kameshwari</h1>
+    <div class="contact-info">
+      TJS College of Arts and Science<br/>
+      Email: your.email@example.com<br/>
+      Location: Tamil Nadu, India
+    </div>
+
+    <div class="section">
+      <h2>Objective</h2>
+      <p>I am a passionate and dedicated undergraduate student currently pursuing my Bachelor's degree at TJS College of Arts and Science. I have a strong interest in programming and love solving problems using code. I am a quick learner and always eager to explore new technologies.</p>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+      <p><span class="highlight">Bachelor of Science</span> – TJS College of Arts and Science</p>
+      <p><strong>Year:</strong> 2022 – Present</p>
+    </div>
+
+    <div class="section">
+      <h2>Skills</h2>
+      <ul>
+        <li>Strong knowledge of programming fundamentals</li>
+        <li>Proficient in languages like C, Python, and JavaScript</li>
+        <li>Web development using HTML, CSS, and basic JavaScript</li>
+        <li>Fast learner and good at adapting to new tools and technologies</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Projects</h2>
+      <p><strong>Personal Portfolio Website</strong><br/>
+      Created a responsive personal website using HTML and CSS to showcase my skills and projects.</p>
+
+      <p><strong>Simple Calculator</strong><br/>
+      Developed a basic calculator using HTML, CSS, and JavaScript for practice and learning purpose.</p>
+    </div>
+
+    <div class="section">
+      <h2>Strengths</h2>
+      <ul>
+        <li>Good communication and teamwork abilities</li>
+        <li>Quick learning and self-motivated</li>
+        <li>Strong problem-solving skills</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Languages</h2>
+      <ul>
+        <li>English – Proficient</li>
+        <li>Tamil – Native</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Interests</h2>
+      <ul>
+        <li>Web development</li>
+        <li>Learning new programming languages</li>
+        <li>Participating in coding challenges</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
+
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Kameshwari's Resume</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>C Kameshwari</h1>
+            <p>Bachelor's Student, TJS College of Arts and Science</p>
+        </header>
+        <section class="about">
+            <h2>About Me</h2>
+            <p>I'm a passionate and driven student with a strong interest in coding. I'm always looking to learn and improve my skills.</p>
+        </section>
+        <section class="education">
+            <h2>Education</h2>
+            <ul>
+                <li>Bachelor's Degree, TJS College of Arts and Science (Current)</li>
+            </ul>
+        </section>
+        <section class="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Coding (Proficient in various programming languages)</li>
+                <li>Quick Learner</li>
+                <li>Strong Problem-Solving Skills</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
+
+styles.css
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.about, .education, .skills {
+    margin-top: 20px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+This resume is simple, clean, and easy to read. You can customize it further to fit your needs and style. Just save the HTML and CSS code in separate files (e.g., `index.html` and `styles.css`) and open the HTML file in a web browser to view your resume.
